@@ -1,0 +1,12 @@
+# V0.5
+ffmpeg-python
+scenedetect[opencv]
+opencv-python
+librosa
+anthropic
+python-dotenv
+duckdb
+pyyaml
+
+# tests
+pytest

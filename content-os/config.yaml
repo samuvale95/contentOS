@@ -1,0 +1,32 @@
+general:
+  proxy_width: 320
+  proxy_height: 180
+  proxy_fps: 24
+
+quality_gate:
+  sharpness_min: 50.0
+  brightness_min: 25.0
+  brightness_max: 230.0
+  motion_score_min: 0.5
+  stability_max: 12.0        # optical flow variance ceiling
+  jerk_max: 8.0              # 2nd derivative of flow magnitude
+  oscillation_band_hz: [0.5, 2.0]
+  oscillation_energy_max: 0.35   # fraction of spectral energy in band
+  roll_max_deg: 4.0          # unintentional horizon rotation across a scene
+  movement_trim_ms: 500
+
+beat_sync:
+  duration_tolerance_s: 0.15   # stretch via setpts within this; else discard
+  max_stretch_factor: 1.25     # cap on setpts speed adjustment
+
+grade:
+  normalize: true
+  lut: null                    # e.g. "teal_orange_outdoor" — set from Channel Profile
+
+paths:
+  music_library: library/music
+  lut_library: library/luts
+  db: db/content_os.duckdb
+  io_input: io/input
+  io_work: io/work
+  io_output: io/output

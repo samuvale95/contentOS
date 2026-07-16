@@ -1,0 +1,11 @@
+.env
+db/*.duckdb
+io/input/*
+io/work/*
+io/output/*
+!io/input/.gitkeep
+!io/work/.gitkeep
+!io/output/.gitkeep
+__pycache__/
+*.pyc
+.pytest_cache/
